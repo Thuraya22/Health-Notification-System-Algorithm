@@ -9,7 +9,7 @@ public class HealthmonitoringappMain {
     int[] healthinfo = {34,130,30};
     int[] Safelimit = {38,110,16};
     
-    int v = 0;
+    int v = 3;
     while (v < healthinfo.length)
     {
         System.out.println(" Checking the biomarkers: " + healthinfo[v]);
