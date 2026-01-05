@@ -13,7 +13,7 @@ public class HealthmonitoringappMain {
     while (v < healthinfo.length)
     {
         System.out.println(" Checking the biomarkers: " + healthinfo[v]);
-        if (healthinfo[v] > Safelimit[v])
+        if (healthinfo[v] >= Safelimit[v])
         {
             System.out.println(" Health Warning very important:" + biomarkers[v] + " exceeds the safety level!!!" );
         }
